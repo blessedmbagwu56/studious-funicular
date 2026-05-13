@@ -1,0 +1,214 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Hanken Grotesk", sans-serif;
+}
+
+body {
+  background-color: hsl(241, 100%, 89%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background-color: hsl(0, 0%, 100%);
+  width: 650px;
+  min-height: 470px;
+  display: flex;
+  border-radius: 20px;
+}
+
+.card-1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+  text-align: center;
+  background: linear-gradient(
+    to bottom,
+    hsl(252, 100%, 67%),
+    hsl(241, 81%, 54%)
+  ); /* Gradient background */
+  width: 325px;
+  border-radius: 20px;
+}
+
+.card-1 p:first-child {
+  padding-top: 20px;
+  padding-bottom: 30px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.p {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.card-1 h1 {
+  font-size: 60px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 0;
+  color: hsl(0, 0%, 100%);
+}
+
+.score {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+  width: 170px;
+  height: 170px;
+  padding-top: 60px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at top,
+    hsla(256, 72%, 46%, 1),
+    hsla(241, 72%, 46%, 0) 100%
+  ); /* Gradient background for the circle */
+}
+
+.card-1 p {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 500;
+  color: hsl(241, 100%, 89%);
+}
+
+.remark {
+  padding-top: 15px;
+  width: 250px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.card-1 h2 {
+  font-size: 24px;
+  margin-top: 15px;
+  font-weight: 700;
+  color: hsl(0, 0%, 100%);
+}
+
+.card-2 {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  width: 325px;
+}
+
+.card-2 h4 {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.card-2 button {
+  font-size: 15px;
+  font-weight: 500;
+  padding: 15px 10px;
+  border: none;
+  width: 100%;
+  text-align: start;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.reaction {
+  background-color: hsl(0, 100%, 96%);
+  color: hsl(0, 100%, 67%);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.memory {
+  background-color: hsl(39, 100%, 96%);
+  color: hsl(39, 100%, 56%);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.verbal {
+  background-color: hsl(166, 100%, 96%);
+  color: hsl(166, 100%, 37%);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.visual {
+  background-color: hsl(234, 85%, 95%);
+  color: hsl(234, 85%, 45%);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 0;
+}
+
+.continue {
+  background-color: hsl(224, 30%, 27%);
+  color: hsl(0, 0%, 100%);
+  width: 100%;
+  border-radius: 50px;
+  text-align: center;
+  margin-top: 20px;
+  padding: 20px 20px;
+}
+
+img {
+  width: 20px;
+  height: 20px;
+  /* margin-right: 10px; */
+}
+
+.eight {
+  color: hsl(166, 100%, 3%);
+}
+
+.hundred {
+  color: hsl(224, 30%, 27%);
+}
+
+.number {
+  padding-left: 90px;
+}
+
+.number-memory {
+  padding-left: 95px;
+}
+.number-verbal {
+  padding-left: 110px;
+}
+
+.number-visual {
+  padding-left: 110px;
+}
+
+/* MAIN COLORS */
+/* - Light red: hsl(0, 100%, 67%)
+- Orangey yellow: hsl(39, 100%, 56%)
+- Green teal: hsl(166, 100%, 37%)
+- Cobalt blue: hsl(234, 85%, 45%)
+
+## Gradients
+
+- Light slate blue (background): hsl(252, 100%, 67%)
+- Light royal blue (background): hsl(241, 81%, 54%)
+
+- Violet blue (circle): hsla(256, 72%, 46%, 1)
+ hsla(241, 72%, 46%, 0)
+
+
+
+### Neutral
+
+- White: hsl(0, 0%, 100%)
+- Pale blue: hsl(221, 100%, 96%)
+- Light lavender: hsl(241, 100%, 89%)
+- Dark gray blue: hsl(224, 30%, 27%) */
